@@ -64,5 +64,148 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Argentic is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://getargentic.com/
+Argentic provides an engine that keeps AI agents accurate for weeks by persisting state across runs. It offers a platform where users can create accounts, integrate TypeScript or Python clients, and manage agent steps, usage, and team. The service includes free prototype access with 5,000 agent steps per month and paid plans starting at $20 per month for 80,000 steps, with additional usage pricing. Documentation covers client libraries, frameworks, quickstart guides, and API reference. The company emphasizes privacy, security, and transparency, providing terms, privacy policy, and a trust page.
+
+**Areas:** Company · AI · Platform · MemoryEngine · Automation
+
+## Argentic on APIs.io
+
+Everything profiled for Argentic is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/getargentic-com/](https://apis.io/providers/getargentic-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [Argentic Agents API](https://apis.io/apis/getargentic-com/getargentic-com-agents-api/) — Run an agent.
+- [Argentic Runs API](https://apis.io/apis/getargentic-com/getargentic-com-runs-api/) — Finish a run that was cut off, read the run history, check a run.
+- [Argentic Usage API](https://apis.io/apis/getargentic-com/getargentic-com-usage-api/) — See your limits and what you have used.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Argentic Agentic Access](https://apis.io/agentic-access/getargentic-com/getargentic-com-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ResumeRequest](https://apis.io/schemas/getargentic-com/getargentic-com-resume-request/)
+- [Run](https://apis.io/schemas/getargentic-com/getargentic-com-run/)
+- [RunRequest](https://apis.io/schemas/getargentic-com/getargentic-com-run-request/)
+- [RunResponse](https://apis.io/schemas/getargentic-com/getargentic-com-run-response/)
+- [Setup](https://apis.io/schemas/getargentic-com/getargentic-com-setup/)
+- [Verification](https://apis.io/schemas/getargentic-com/getargentic-com-verification/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Getargentic Com Context](https://apis.io/jsonld/getargentic-com/getargentic-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Argentic API Rules](https://apis.io/rules/getargentic-com/getargentic-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Argentic Authentication](https://apis.io/security/getargentic-com/getargentic-com-authentication/)
+- [Argentic Domain Security](https://apis.io/security/getargentic-com/getargentic-com-domain-security/)
+- [Argentic Vulnerability Disclosure](https://apis.io/security/getargentic-com/getargentic-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Argentic Plans Pricing](https://apis.io/plans/getargentic-com/getargentic-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://getargentic.com/)
+- [Documentation](https://getargentic.com/docs/)
+- [Getting started](https://getargentic.com/docs/quickstart/)
+- [API reference](https://getargentic.com/docs/client/)
+- [Pricing](https://getargentic.com/pricing/)
+- [Sign up](https://getargentic.com/platform/sign-up/)
+- [Changelog](https://getargentic.com/changelog/)
+- [Blog](https://getargentic.com/blog/)
+- [Security](https://getargentic.com/security/)
+- [Terms of service](https://getargentic.com/terms/)
+- [Privacy policy](https://getargentic.com/privacy/)
+- [GitHub](https://github.com/Argentic-AI)
+
+## API Evangelist rating
+
+**Kin Score 68.2** — exemplar · rubric 0.43.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 69.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.6 |
+| Developer ergonomics | 64.4 |
+| Access clarity | 65.5 |
+
+**Agent readiness 65.9** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 36.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/getargentic-com/](https://apis.io/providers/getargentic-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Argentic: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/getargentic-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
